@@ -22,6 +22,8 @@ Locked-down desktop    →    slimproxy on unmanaged host    →    internet (di
 
 ## Installation
 
+Requires Python 3.13+; the runtime is pinned in `.python-version`.
+
 Install globally via `uv` (recommended):
 
 ```bash
