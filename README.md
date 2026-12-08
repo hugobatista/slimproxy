@@ -22,7 +22,7 @@ Locked-down desktop    →    slimproxy on unmanaged host    →    internet (di
 
 ## Installation
 
-Requires Python 3.12+; the runtime is pinned in `.python-version`.
+Requires Python (see `pyproject.toml` for the supported floor); the runtime is pinned in `.python-version`.
 
 Install globally via `uv` (recommended):
 
